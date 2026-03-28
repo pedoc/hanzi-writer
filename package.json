@@ -27,7 +27,7 @@
     "jest-cli": "^0.7.1",
     "svg.js": "2.2.5",
     "webpack": "^3.6.0",
-    "webpack-dev-server": "^2.9.1"
+    "webpack-dev-server": "^5.2.1"
   },
   "scripts": {
     "test": "jest",
